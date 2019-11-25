@@ -11,8 +11,8 @@
 
 ## Python-side
 * Manifest : 
-** Bump module version to `13.0.1.0.0`.
-** In the manifest, rename python dependencies to use the PyPI distribution name instead of the import name (see https://github.com/odoo/odoo/pull/25549 for more information)
+  * Bump module version to `13.0.1.0.0`.
+  * In the manifest, rename python dependencies to use the PyPI distribution name instead of the import name (see https://github.com/odoo/odoo/pull/25549 for more information)
 * Remove any possible migration script from previous version.
 * Compute methods:
   * Check that all "compute" methods of non-stored computed fields assign a value in any case to the field, even if it is a falsy one. (https://github.com/odoo/odoo/pull/36743/commits/2e43bfc1c4b2f61e0459614f61f90a77dc3b7233).
@@ -35,6 +35,7 @@
 ## Misc 
 * Check tasks of previous versions if you are migrating from lower versions than v12. It's also recommended to check for things not done in previous migrations.
 * Do the rest of the changes you need to do for making the module works on new version.
+* Run oca-gen-addon-readme to update the correct addresses in README.md
 
 Regex which can help to find the things to remove/change:
 
